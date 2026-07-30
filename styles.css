@@ -1,0 +1,16 @@
+.desmos-interactive-frame {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 8px;
+  background: var(--background-primary);
+}
+
+.desmos-interactive-error {
+  padding: 0.9rem 1rem;
+  border-left: 3px solid var(--text-error);
+  color: var(--text-error);
+  background: var(--background-primary-alt);
+  white-space: pre-wrap;
+}

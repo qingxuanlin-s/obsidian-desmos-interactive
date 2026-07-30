@@ -1,0 +1,9 @@
+{
+  "id": "desmos-interactive",
+  "name": "Desmos Interactive",
+  "version": "0.1.0",
+  "minAppVersion": "1.7.0",
+  "description": "Live interactive Desmos graphs from concise LaTeX code blocks.",
+  "author": "mrfox",
+  "isDesktopOnly": true
+}
